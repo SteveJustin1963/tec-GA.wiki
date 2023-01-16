@@ -22,20 +22,21 @@ There are many different algorithms for finding the shortest path between two po
 - to generate new and innovative solutions to problems.
 - to optimize existing solutions to problems.
 
-### pathfinding algorithm- find the shortest path between two points
+## pathfinding algorithm
+find the shortest path between two points
 by simulating the process of natural selection. The algorithm will start with a set of potential paths and then evaluate each path based on how well it performs. The fittest paths will be more likely to survive and reproduce, and over time this can help to find the best solution to the problem. code example `xy.c`. test in https://www.onlinegdb.com/online_c_compiler
 
 
-### genetic programming 
+## genetic programming 
 in MINT [2] [3]
 
 
-
-
- ## Dijkstra's algorithm 
+## Dijkstra's algorithm 
 is a pathfinding algorithm that finds the shortest path between two nodes in a graph. It is a greedy algorithm, meaning that it always chooses the path that appears to be the best at the time, without considering the long-term effects of its choices.
+
 ## Floyd-Warshall 
 algorithm is an algorithm for finding the shortest paths between all pairs of nodes in a graph. It is a dynamic programming algorithm, meaning that it breaks the problem down into smaller subproblems and solves each one in turn.
+
 ## A* is a pathfinding algorithm 
 that finds the shortest path between two nodes in a graph. It is a heuristic algorithm, meaning that it uses a heuristic to guide its search. The most common heuristic for A* is the Manhattan distance (the sliding-tile puzzles is called Manhattan distance. It is computed by counting the number of moves along the grid that each tile is displaced from its goal position, and summing these values over all tiles), which calculates the distance between two points in a grid.
 
